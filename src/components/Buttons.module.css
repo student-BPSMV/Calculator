@@ -1,0 +1,14 @@
+
+.btn_container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 135px;
+    margin-left: 30px;    
+}
+
+.button{
+    width: 45px;
+    height: 45px;
+    border-radius: 3px; 
+}
